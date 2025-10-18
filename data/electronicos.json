@@ -1,0 +1,72 @@
+[
+    {
+        "codigo": "ELEC001",
+        "nombre": "Mouse Inalámbrico",
+        "precio_compra": 15.0,
+        "cantidad_stock": 10,
+        "fecha_ingreso": "2025-10-18",
+        "meses_garantia": 12,
+        "fecha_fin_garantia": "2026-10-13",
+        "tipo": "electronico"
+    },
+    {
+        "codigo": "ELEC002",
+        "nombre": "Teclado Mecánico RGB",
+        "precio_compra": 45.0,
+        "cantidad_stock": 7,
+        "fecha_ingreso": "2025-10-18",
+        "meses_garantia": 24,
+        "fecha_fin_garantia": "2027-10-08",
+        "tipo": "electronico"
+    },
+    {
+        "codigo": "ELEC003",
+        "nombre": "Audífonos Bluetooth",
+        "precio_compra": 35.0,
+        "cantidad_stock": 15,
+        "fecha_ingreso": "2025-10-18",
+        "meses_garantia": 12,
+        "fecha_fin_garantia": "2026-10-13",
+        "tipo": "electronico"
+    },
+    {
+        "codigo": "ELEC004",
+        "nombre": "Webcam HD 1080p",
+        "precio_compra": 50.0,
+        "cantidad_stock": 4,
+        "fecha_ingreso": "2025-10-18",
+        "meses_garantia": 18,
+        "fecha_fin_garantia": "2027-04-11",
+        "tipo": "electronico"
+    },
+    {
+        "codigo": "ELEC005",
+        "nombre": "Hub USB 4 Puertos",
+        "precio_compra": 12.0,
+        "cantidad_stock": 20,
+        "fecha_ingreso": "2025-10-18",
+        "meses_garantia": 6,
+        "fecha_fin_garantia": "2026-04-16",
+        "tipo": "electronico"
+    },
+    {
+        "codigo": "ELEC006",
+        "nombre": "Cable HDMI 2m",
+        "precio_compra": 8.0,
+        "cantidad_stock": 25,
+        "fecha_ingreso": "2025-10-18",
+        "meses_garantia": 12,
+        "fecha_fin_garantia": "2026-10-13",
+        "tipo": "electronico"
+    },
+    {
+        "codigo": "ELEC007",
+        "nombre": "Mousepad Gaming XL",
+        "precio_compra": 18.0,
+        "cantidad_stock": 12,
+        "fecha_ingreso": "2025-10-18",
+        "meses_garantia": 6,
+        "fecha_fin_garantia": "2026-04-16",
+        "tipo": "electronico"
+    }
+]

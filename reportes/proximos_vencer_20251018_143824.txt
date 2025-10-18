@@ -1,0 +1,35 @@
+======================================================================
+REPORTE DE PRODUCTOS PRÓXIMOS A VENCER
+Fecha: 2025-10-18 14:38:24
+======================================================================
+
+⚠️ Leche Entera 1L
+   Código: PER001
+   Vence en: 0 días
+   Fecha vencimiento: 2025-10-18
+   Stock: 25
+--------------------------------------------------
+⚠️ Pan Integral 500g
+   Código: PER002
+   Vence en: 0 días
+   Fecha vencimiento: 2025-10-18
+   Stock: 30
+--------------------------------------------------
+⚠️ Yogurt Natural 1kg
+   Código: PER003
+   Vence en: 3 días
+   Fecha vencimiento: 2025-10-22
+   Stock: 15
+--------------------------------------------------
+⚠️ Queso Fresco 250g
+   Código: PER004
+   Vence en: 0 días
+   Fecha vencimiento: 2025-10-19
+   Stock: 8
+--------------------------------------------------
+⚠️ Frutas Frescas Mix
+   Código: PER006
+   Vence en: 0 días
+   Fecha vencimiento: 2025-10-18
+   Stock: 101
+--------------------------------------------------

@@ -1,0 +1,65 @@
+[
+    {
+        "codigo": "PER001",
+        "nombre": "Leche Entera 1L",
+        "precio_compra": 1.5,
+        "cantidad_stock": 25,
+        "fecha_ingreso": "2025-10-18",
+        "fecha_vencimiento": "2025-10-18",
+        "tipo": "perecible"
+    },
+    {
+        "codigo": "PER002",
+        "nombre": "Pan Integral 500g",
+        "precio_compra": 2.0,
+        "cantidad_stock": 30,
+        "fecha_ingreso": "2025-10-18",
+        "fecha_vencimiento": "2025-10-18",
+        "tipo": "perecible"
+    },
+    {
+        "codigo": "PER003",
+        "nombre": "Yogurt Natural 1kg",
+        "precio_compra": 3.5,
+        "cantidad_stock": 15,
+        "fecha_ingreso": "2025-10-18",
+        "fecha_vencimiento": "2025-10-23",
+        "tipo": "perecible"
+    },
+    {
+        "codigo": "PER004",
+        "nombre": "Queso Fresco 250g",
+        "precio_compra": 4.0,
+        "cantidad_stock": 8,
+        "fecha_ingreso": "2025-10-18",
+        "fecha_vencimiento": "2025-10-20",
+        "tipo": "perecible"
+    },
+    {
+        "codigo": "PER005",
+        "nombre": "Jamón de Pavo 200g",
+        "precio_compra": 5.5,
+        "cantidad_stock": 12,
+        "fecha_ingreso": "2025-10-18",
+        "fecha_vencimiento": "2025-10-28",
+        "tipo": "perecible"
+    },
+    {
+        "codigo": "PER006",
+        "nombre": "Frutas Frescas Mix",
+        "precio_compra": 6.0,
+        "cantidad_stock": 101,
+        "fecha_ingreso": "2025-10-18",
+        "fecha_vencimiento": "2025-10-18",
+        "tipo": "perecible"
+    },
+    {
+        "codigo": "0101",
+        "nombre": "atun tuna",
+        "precio_compra": 12.12,
+        "cantidad_stock": 100,
+        "fecha_ingreso": "2025-10-18",
+        "fecha_vencimiento": "2026-01-22",
+        "tipo": "perecible"
+    }
+]
